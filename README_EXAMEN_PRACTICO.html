@@ -1,0 +1,442 @@
+<h1 id="sm2_examen_practico">SM2_EXAMEN_PRACTICO</h1>
+<h2 id="nombre-del-curso">Nombre del curso</h2>
+<p><strong>Móviles II</strong></p>
+<h2 id="nombre-del-alumno">Nombre del alumno</h2>
+<p><em>Sebastian Arce Bracamonte</em></p>
+<h2 id="fecha">Fecha</h2>
+<p><strong>21 de octubre de 2025</strong></p>
+<h2 id="url-del-repositorio-github">URL del repositorio Github</h2>
+<p><a
+href="https://github.com/KrCrimson/SM2_EXAMEN_PRACTICO">https://github.com/KrCrimson/SM2_EXAMEN_PRACTICO</a></p>
+<h2 id="descripción-del-proyecto">Descripción del Proyecto</h2>
+<p>Sistema multiplataforma para control de accesos universitarios,
+gestión de guardias y registro de asistencias, desarrollado con
+<strong>Flutter</strong> y <strong>Node.js</strong>.</p>
+<hr />
+<h2 id="historias-de-usuario-por-sprint">Historias de Usuario por
+Sprint</h2>
+<h3 id="sprint-1">Sprint 1</h3>
+<h4 id="historia-de-usuario-autenticación-de-guardias">Historia de
+Usuario: Autenticación de guardias</h4>
+<p>Como guardia, quiero iniciar sesión con usuario y contraseña, para
+acceder al sistema de control de accesos.</p>
+<p><strong>Criterios de Aceptación</strong> - El guardia puede ingresar
+sus credenciales y acceder si son válidas. - Se valida el rol y se
+muestra la interfaz correspondiente.</p>
+<h4 id="historia-de-usuario-manejo-de-roles">Historia de Usuario: Manejo
+de roles</h4>
+<p>Como administrador, quiero distinguir entre guardias y
+administradores, para asignar permisos y funcionalidades
+específicas.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema muestra
+diferentes opciones según el rol. - Los administradores pueden acceder a
+la gestión avanzada.</p>
+<h4 id="historia-de-usuario-logout-seguro">Historia de Usuario: Logout
+seguro</h4>
+<p>Como usuario, quiero cerrar sesión de forma segura, para proteger mi
+cuenta y datos personales.</p>
+<p><strong>Criterios de Aceptación</strong> - El usuario puede cerrar
+sesión desde cualquier pantalla. - La sesión se elimina correctamente en
+frontend y backend.</p>
+<h4 id="historia-de-usuario-sesión-configurable">Historia de Usuario:
+Sesión configurable</h4>
+<p>Como usuario, quiero que la sesión tenga un tiempo configurable, para
+mayor seguridad y control de acceso.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema permite definir
+el tiempo de expiración de sesión. - Se notifica al usuario antes de
+cerrar sesión automáticamente.</p>
+<h4 id="historia-de-usuario-cambio-de-contraseña">Historia de Usuario:
+Cambio de contraseña</h4>
+<p>Como usuario, quiero cambiar mi contraseña periódicamente, para
+mantener mi cuenta segura.</p>
+<p><strong>Criterios de Aceptación</strong> - El usuario puede cambiar
+su contraseña desde el perfil. - Se valida la contraseña anterior y la
+nueva.</p>
+<hr />
+<h3 id="sprint-2">Sprint 2</h3>
+<h4 id="historia-de-usuario-registrar-guardias">Historia de Usuario:
+Registrar guardias</h4>
+<p>Como administrador, quiero registrar nuevos guardias, para ampliar el
+equipo de seguridad.</p>
+<p><strong>Criterios de Aceptación</strong> - El administrador puede
+crear guardias con datos básicos. - Se valida la información antes de
+guardar.</p>
+<h4 id="historia-de-usuario-activardesactivar-guardias">Historia de
+Usuario: Activar/desactivar guardias</h4>
+<p>Como administrador, quiero activar o desactivar guardias, para
+controlar el acceso al sistema.</p>
+<p><strong>Criterios de Aceptación</strong> - El administrador puede
+cambiar el estado de los guardias. - Los guardias desactivados no pueden
+iniciar sesión.</p>
+<h4 id="historia-de-usuario-asignar-puntos-de-control">Historia de
+Usuario: Asignar puntos de control</h4>
+<p>Como administrador, quiero asignar puntos de control a los guardias,
+para organizar la cobertura de accesos.</p>
+<p><strong>Criterios de Aceptación</strong> - El administrador puede
+seleccionar puntos de control y asignarlos. - El sistema muestra la
+asignación actualizada.</p>
+<h4 id="historia-de-usuario-modificar-datos-guardias">Historia de
+Usuario: Modificar datos guardias</h4>
+<p>Como administrador, quiero modificar los datos de los guardias, para
+mantener la información actualizada.</p>
+<p><strong>Criterios de Aceptación</strong> - El administrador puede
+editar datos y roles de guardias. - Se valida la información antes de
+guardar cambios.</p>
+<h4 id="historia-de-usuario-reportes-actividad-guardias">Historia de
+Usuario: Reportes actividad guardias</h4>
+<p>Como administrador, quiero ver reportes de actividad de los guardias,
+para supervisar el desempeño y detectar incidencias.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema muestra
+reportes con fechas, horarios y acciones realizadas. - Se pueden filtrar
+los reportes por guardia y periodo.</p>
+<hr />
+<h3 id="sprint-3">Sprint 3</h3>
+<h4 id="historia-de-usuario-conexión-bd-estudiantes">Historia de
+Usuario: Conexión BD estudiantes</h4>
+<p>Como usuario, quiero que el sistema se conecte a la base de datos de
+estudiantes, para validar datos y registrar asistencias.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema consulta la BD
+y valida la existencia del estudiante. - Se muestra información
+relevante en la interfaz.</p>
+<h4 id="historia-de-usuario-sincronización-datos-estudiantes">Historia
+de Usuario: Sincronización datos estudiantes</h4>
+<p>Como usuario, quiero que los datos de estudiantes se sincronicen
+automáticamente, para mantener la información actualizada.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema sincroniza los
+datos con la BD central. - Se notifica al usuario en caso de cambios o
+errores.</p>
+<h4 id="historia-de-usuario-consultar-estado-estudiante">Historia de
+Usuario: Consultar estado estudiante</h4>
+<p>Como usuario, quiero consultar el estado de un estudiante, para
+verificar si está activo o inactivo.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema muestra el
+estado actual del estudiante. - Solo los estudiantes activos pueden
+registrar asistencias.</p>
+<h4 id="historia-de-usuario-obtener-datos-básicos">Historia de Usuario:
+Obtener datos básicos</h4>
+<p>Como usuario, quiero ver los datos básicos del estudiante, para
+confirmar identidad y carrera.</p>
+<p><strong>Criterios de Aceptación</strong> - Se muestran ID, nombre y
+carrera del estudiante. - El usuario puede buscar por nombre o
+código.</p>
+<h4 id="historia-de-usuario-verificar-vigencia-matrícula">Historia de
+Usuario: Verificar vigencia matrícula</h4>
+<p>Como usuario, quiero verificar la vigencia de la matrícula, para
+autorizar el registro de asistencia.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema valida la
+vigencia antes de registrar asistencia. - Se notifica si la matrícula
+está vencida.</p>
+<h4 id="historia-de-usuario-detectar-pulseras-nfc">Historia de Usuario:
+Detectar pulseras NFC</h4>
+<p>Como usuario, quiero que el sistema detecte pulseras NFC
+automáticamente, para identificar estudiantes al ingresar.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema detecta
+pulseras en rango y muestra la información. - Se registra la detección
+en la BD.</p>
+<h4 id="historia-de-usuario-leer-id-único-pulsera">Historia de Usuario:
+Leer ID único pulsera</h4>
+<p>Como usuario, quiero que el sistema lea el ID único de la pulsera
+NFC, para asociar la pulsera al estudiante correcto.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema lee y almacena
+el ID único de cada pulsera. - Se valida la asociación con el
+estudiante.</p>
+<h4 id="historia-de-usuario-asociar-id-con-estudiante">Historia de
+Usuario: Asociar ID con estudiante</h4>
+<p>Como usuario, quiero asociar el ID de la pulsera NFC con el
+estudiante, para vincular identidad física y digital.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema permite asociar
+pulseras a estudiantes. - Se valida la asociación antes de registrar
+asistencia.</p>
+<h4 id="historia-de-usuario-mostrar-detecciones-tiempo-real">Historia de
+Usuario: Mostrar detecciones tiempo real</h4>
+<p>Como usuario, quiero ver las detecciones de pulseras en tiempo real,
+para monitorear la actividad en los puntos de control.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema muestra las
+detecciones en la interfaz. - Se actualiza la información en tiempo
+real.</p>
+<h4 id="historia-de-usuario-múltiples-detecciones">Historia de Usuario:
+Múltiples detecciones</h4>
+<p>Como usuario, quiero que el sistema procese múltiples detecciones
+simultáneas, para agilizar el registro de asistencias.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema puede procesar
+varias pulseras al mismo tiempo. - Se registran todas las asistencias
+correctamente.</p>
+<h4 id="historia-de-usuario-validar-id-pulsera">Historia de Usuario:
+Validar ID pulsera</h4>
+<p>Como usuario, quiero validar la autenticidad del ID de la pulsera,
+para evitar fraudes y errores.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema verifica el ID
+contra la BD. - Solo pulseras válidas pueden registrar asistencia.</p>
+<h4 id="historia-de-usuario-verificar-estado-activo">Historia de
+Usuario: Verificar estado activo</h4>
+<p>Como usuario, quiero verificar que el estudiante esté activo, para
+autorizar el registro de asistencia.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema consulta el
+estado en la BD. - Solo estudiantes activos pueden registrar
+asistencia.</p>
+<h4 id="historia-de-usuario-mostrar-datos-estudiante">Historia de
+Usuario: Mostrar datos estudiante</h4>
+<p>Como usuario, quiero ver los datos del estudiante al registrar
+asistencia, para confirmar identidad y evitar errores.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema muestra los
+datos completos en la interfaz. - Se valida la información antes de
+registrar asistencia.</p>
+<h4 id="historia-de-usuario-autorización-manual">Historia de Usuario:
+Autorización manual</h4>
+<p>Como guardia, quiero autorizar manualmente el acceso de estudiantes,
+para tener control final sobre el ingreso.</p>
+<p><strong>Criterios de Aceptación</strong> - El guardia puede autorizar
+o denegar el acceso desde la app. - Se registra la decisión con
+timestamp.</p>
+<h4 id="historia-de-usuario-registrar-decisión-timestamp">Historia de
+Usuario: Registrar decisión timestamp</h4>
+<p>Como guardia, quiero registrar la decisión de acceso con fecha y
+hora, para mantener trazabilidad y auditoría.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema almacena la
+decisión con usuario, fecha y hora. - Se puede consultar el historial de
+decisiones.</p>
+<h4 id="historia-de-usuario-registrar-accesos">Historia de Usuario:
+Registrar accesos</h4>
+<p>Como usuario, quiero registrar todos los accesos de entrada y salida,
+para controlar los movimientos en el campus.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema registra cada
+acceso con fecha, hora y usuario. - Se puede consultar el historial
+completo.</p>
+<h4 id="historia-de-usuario-guardar-fecha-hora-datos">Historia de
+Usuario: Guardar fecha, hora, datos</h4>
+<p>Como usuario, quiero que el sistema guarde la fecha, hora y datos
+relevantes de cada evento, para mantener un registro completo y
+seguro.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema almacena todos
+los datos en la BD. - Se puede consultar y exportar el historial.</p>
+<h4 id="historia-de-usuario-distinguir-entradasalida">Historia de
+Usuario: Distinguir entrada/salida</h4>
+<p>Como usuario, quiero que el sistema distinga entre entradas y
+salidas, para saber quién está dentro del campus.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema registra si el
+acceso es de entrada o salida. - Se puede consultar el estado actual de
+cada usuario.</p>
+<h4 id="historia-de-usuario-registrar-ubicación">Historia de Usuario:
+Registrar ubicación</h4>
+<p>Como usuario, quiero que el sistema registre la ubicación de cada
+acceso, para saber por dónde ingresó cada usuario.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema almacena la
+ubicación en cada registro de acceso. - Se puede consultar y filtrar por
+ubicación.</p>
+<h4 id="historia-de-usuario-historial-completo">Historia de Usuario:
+Historial completo</h4>
+<p>Como administrador, quiero consultar el historial completo de
+accesos, para auditorías y análisis de seguridad.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema muestra el
+historial ordenado por fecha y usuario. - Se pueden exportar los datos
+para análisis externo.</p>
+<hr />
+<h3 id="sprint-4">Sprint 4</h3>
+<h4 id="historia-de-usuario-recopilar-datos-ml">Historia de Usuario:
+Recopilar datos ML</h4>
+<p>Como administrador, quiero recopilar datos para Machine Learning,
+para futuros análisis y predicciones.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema almacena los
+datos relevantes en la BD. - Se pueden exportar para entrenamiento
+externo.</p>
+<h4 id="historia-de-usuario-analizar-patrones-flujo">Historia de
+Usuario: Analizar patrones flujo</h4>
+<p>Como administrador, quiero analizar los patrones de flujo de
+estudiantes, para optimizar la gestión de accesos y recursos.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema genera reportes
+básicos de flujo. - Se pueden visualizar tendencias en la interfaz.</p>
+<h4 id="historia-de-usuario-predecir-horarios-pico">Historia de Usuario:
+Predecir horarios pico</h4>
+<p>Como administrador, quiero predecir los horarios pico de acceso, para
+mejorar la planificación de recursos.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema utiliza los
+datos históricos para estimar horarios pico. - Se muestran alertas en la
+interfaz.</p>
+<h4 id="historia-de-usuario-sugerir-horarios-buses">Historia de Usuario:
+Sugerir horarios buses</h4>
+<p>Como administrador, quiero sugerir horarios de buses según el flujo
+de estudiantes, para optimizar el transporte universitario.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema recomienda
+horarios basados en el análisis de datos. - Se pueden ajustar
+manualmente las sugerencias.</p>
+<h4 id="historia-de-usuario-alertas-congestión">Historia de Usuario:
+Alertas congestión</h4>
+<p>Como administrador, quiero recibir alertas de congestión en puntos de
+control, para tomar decisiones rápidas y evitar aglomeraciones.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema detecta y
+notifica congestión en tiempo real. - Se pueden configurar umbrales de
+alerta.</p>
+<h4 id="historia-de-usuario-regresión-lineal">Historia de Usuario:
+Regresión lineal</h4>
+<p>Como administrador, quiero aplicar regresión lineal a los datos de
+acceso, para identificar tendencias y patrones.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema realiza
+análisis estadístico básico. - Se muestran resultados en reportes.</p>
+<h4 id="historia-de-usuario-clustering">Historia de Usuario:
+Clustering</h4>
+<p>Como administrador, quiero agrupar los datos de acceso por
+características, para segmentar usuarios y optimizar recursos.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema realiza
+clustering básico sobre los datos. - Se pueden visualizar los grupos en
+la interfaz.</p>
+<h4 id="historia-de-usuario-series-temporales">Historia de Usuario:
+Series temporales</h4>
+<p>Como administrador, quiero analizar series temporales de accesos,
+para prever tendencias y planificar recursos.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema almacena y
+analiza datos temporales. - Se muestran gráficos de evolución en el
+tiempo.</p>
+<h4 id="historia-de-usuario-entrenar-con-históricos">Historia de
+Usuario: Entrenar con históricos</h4>
+<p>Como administrador, quiero entrenar modelos ML con datos históricos,
+para mejorar la precisión de las predicciones.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema permite
+exportar datos históricos para entrenamiento. - Se pueden comparar
+resultados antes y después del entrenamiento.</p>
+<h4 id="historia-de-usuario-actualización-semanal-modelo">Historia de
+Usuario: Actualización semanal modelo</h4>
+<p>Como administrador, quiero que el modelo ML se actualice
+semanalmente, para mantener la precisión y adaptarse a cambios.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema programa
+actualizaciones automáticas del modelo. - Se notifica al administrador
+tras cada actualización.</p>
+<hr />
+<h3 id="sprint-5">Sprint 5</h3>
+<h4 id="historia-de-usuario-dashboard-general-accesos">Historia de
+Usuario: Dashboard general accesos</h4>
+<p>Como administrador, quiero ver un dashboard general de accesos, para
+monitorear la actividad y tomar decisiones informadas.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema muestra
+métricas clave en tiempo real. - Se pueden filtrar y exportar los
+datos.</p>
+<h4 id="historia-de-usuario-gráficos-flujo-horarios">Historia de
+Usuario: Gráficos flujo horarios</h4>
+<p>Como administrador, quiero ver gráficos de flujo de accesos por
+horarios, para identificar patrones y optimizar recursos.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema genera gráficos
+automáticos con los datos de acceso. - Se pueden ajustar los rangos de
+tiempo y filtros.</p>
+<h4 id="historia-de-usuario-predicciones-modelo-ml">Historia de Usuario:
+Predicciones modelo ML</h4>
+<p>Como administrador, quiero obtener predicciones del modelo ML, para
+anticipar necesidades y mejorar la gestión.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema muestra
+predicciones basadas en los datos actuales. - Se pueden comparar con los
+resultados reales.</p>
+<h4 id="historia-de-usuario-reportes-eficiencia-buses">Historia de
+Usuario: Reportes eficiencia buses</h4>
+<p>Como administrador, quiero ver reportes de eficiencia de los buses
+universitarios, para optimizar el transporte y reducir tiempos de
+espera.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema calcula y
+muestra la eficiencia de los buses. - Se pueden exportar los reportes
+para análisis externo.</p>
+<h4 id="historia-de-usuario-exportar-reportes-pdfexcel">Historia de
+Usuario: Exportar reportes PDF/Excel</h4>
+<p>Como administrador, quiero exportar reportes en PDF o Excel, para
+compartir información y realizar análisis avanzado.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema permite
+exportar los reportes generados. - Se mantiene el formato y la
+integridad de los datos.</p>
+<h4 id="historia-de-usuario-estudiantes-más-activos">Historia de
+Usuario: Estudiantes más activos</h4>
+<p>Como administrador, quiero ver un ranking de los estudiantes más
+activos, para reconocer participación y detectar patrones.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema calcula y
+muestra el ranking actualizado. - Se pueden filtrar por periodo y
+carrera.</p>
+<h4 id="historia-de-usuario-horarios-pico-ml">Historia de Usuario:
+Horarios pico ML</h4>
+<p>Como administrador, quiero identificar los horarios pico mediante ML,
+para mejorar la planificación y evitar congestiones.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema utiliza ML para
+detectar horarios pico. - Se muestran alertas y recomendaciones.</p>
+<h4 id="historia-de-usuario-precisión-modelo-ml">Historia de Usuario:
+Precisión modelo ML</h4>
+<p>Como administrador, quiero medir la precisión del modelo ML, para
+evaluar su desempeño y realizar mejoras.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema calcula
+métricas de precisión automáticamente. - Se muestran resultados en
+reportes y gráficos.</p>
+<h4 id="historia-de-usuario-uso-buses-sugerido-vs-real">Historia de
+Usuario: Uso buses sugerido vs real</h4>
+<p>Como administrador, quiero comparar el uso sugerido de buses con el
+uso real, para ajustar la planificación y mejorar la eficiencia.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema compara datos
+sugeridos y reales. - Se muestran diferencias y recomendaciones.</p>
+<h4 id="historia-de-usuario-comparativo-antesdespués">Historia de
+Usuario: Comparativo antes/después</h4>
+<p>Como administrador, quiero comparar métricas antes y después de
+implementar mejoras, para evaluar el impacto de los cambios.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema muestra
+comparativos claros y detallados. - Se pueden exportar los resultados
+para análisis externo.</p>
+<h4 id="historia-de-usuario-sincronización-app-servidor">Historia de
+Usuario: Sincronización app-servidor</h4>
+<p>Como usuario, quiero que la app y el servidor estén sincronizados,
+para garantizar la consistencia de los datos.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema sincroniza
+datos automáticamente. - Se notifica al usuario en caso de errores o
+conflictos.</p>
+<h4 id="historia-de-usuario-funcionalidad-offline">Historia de Usuario:
+Funcionalidad offline</h4>
+<p>Como usuario, quiero que la app funcione sin conexión a internet,
+para registrar asistencias y consultar datos en cualquier momento.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema almacena datos
+localmente y los sincroniza al reconectar. - Se notifica al usuario
+sobre el estado de la conexión.</p>
+<h4 id="historia-de-usuario-web-y-app-mismo-servidor">Historia de
+Usuario: Web y app mismo servidor</h4>
+<p>Como usuario, quiero que la web y la app compartan el mismo servidor,
+para facilitar la gestión y el mantenimiento.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema permite acceder
+a la web y la app desde la misma URL. - Se mantiene la seguridad y el
+rendimiento.</p>
+<h4 id="historia-de-usuario-múltiples-guardias-simultáneos">Historia de
+Usuario: Múltiples guardias simultáneos</h4>
+<p>Como administrador, quiero que varios guardias puedan operar
+simultáneamente, para mejorar la cobertura y eficiencia del sistema.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema permite la
+concurrencia de guardias. - Se gestionan correctamente los accesos y
+registros.</p>
+<h4 id="historia-de-usuario-actualizaciones-tiempo-real">Historia de
+Usuario: Actualizaciones tiempo real</h4>
+<p>Como usuario, quiero recibir actualizaciones en tiempo real, para
+estar informado de los cambios y eventos importantes.</p>
+<p><strong>Criterios de Aceptación</strong> - El sistema utiliza
+WebSocket o similar para notificaciones. - Se muestra la información
+actualizada en la interfaz.</p>
+<hr />
+<h2 id="sugerencias-de-mejora">Sugerencias de mejora</h2>
+<ul>
+<li>Implementar control de sesión y logout seguro en backend.</li>
+<li>Agregar endpoints para reportes avanzados y exportación directa a
+PDF/Excel.</li>
+<li>Desarrollar lógica ML y análisis estadístico en backend.</li>
+<li>Añadir WebSocket para actualizaciones en tiempo real.</li>
+<li>Mejorar sincronización y funcionalidad offline.</li>
+</ul>
+<hr />
+<h2 id="evidencia-de-funcionalidades">Evidencia de funcionalidades</h2>
+<p><em>(Agrega aquí capturas de pantalla del APP mostrando las
+funcionalidades implementadas)</em></p>
+<hr />
+<h2 id="compilación-y-ejecución-local">Compilación y ejecución
+local</h2>
+<ol type="1">
+<li>Instala Flutter y Node.js en tu equipo.</li>
+<li>Actualiza Flutter a la versión requerida por el proyecto.</li>
+<li>Ejecuta el backend con <code>npm install</code> y
+<code>npm start</code> en la carpeta <code>backend</code>.</li>
+<li>Ejecuta la app Flutter con <code>flutter pub get</code> y
+<code>flutter run</code>.</li>
+</ol>
+<hr />
+<h2 id="contacto-docente-y-verificación">Contacto docente y
+verificación</h2>
+<ul>
+<li>Compila y ejecuta la app localmente para mostrar la funcionalidad al
+docente.</li>
+<li>Asegúrate de que el README y el PDF incluyan la URL del repositorio
+público.</li>
+</ul>

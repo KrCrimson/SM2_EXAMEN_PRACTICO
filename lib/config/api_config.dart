@@ -3,7 +3,7 @@ class ApiConfig {
   static const String _baseUrlDev = 'http://192.168.1.51:3000';
 
   // Para producción - URL de Vercel
-  static const String _baseUrlProd = 'https://TU-PROYECTO.vercel.app';
+  static const String _baseUrlProd = 'https://sm-2-examen-practico.vercel.app/';
 
   // Cambiar a true cuando compiles la APK para producción
   static const bool _isProduction = true;
